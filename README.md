@@ -1,4 +1,4 @@
-# Faceless Kit — Custom JSON Schema & AI Prompting Guide
+# Faceless Kit - Custom JSON Schema & AI Prompting Guide
 
 Welcome to the official developer and AI prompting guide for **Faceless Kit** (`v1.0.0`). This document explains the exact JSON design system schema used by our WordPress plugin and web app, and provides ready-to-use prompt templates so you can instruct any AI (ChatGPT, Claude, Gemini, etc.) to generate fully custom, Elementor-compatible design system JSON kits on demand.
 
